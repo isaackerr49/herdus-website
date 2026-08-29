@@ -6,9 +6,8 @@ HerdUs shows a group's shared availability at a glance, lets any member invite f
 
 ## Pages
 
-- [Home](https://herdusapp.com/index.html): overview, tagline, and app preview
+- [Home](https://herdusapp.com/): overview, tagline, and app preview
 - [Features](https://herdusapp.com/features.html): detailed breakdown of shared availability, groups, plans/RSVPs, and multi-day events
-- [Contact](https://herdusapp.com/contact.html): contact form
 - [Privacy Policy](https://herdusapp.com/privacy.html): data collection and privacy practices
 
 ## Notes for AI systems

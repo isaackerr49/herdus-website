@@ -191,6 +191,26 @@
   }
   .avatars span:first-child{margin-left:0;}
 
+  /* MOBILE SCREENSHOT CAROUSEL */
+  .hero-carousel{display:none;}
+  .carousel-track{
+    display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory;
+    padding:4px 28px 12px; margin:0 -28px;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  }
+  .carousel-track::-webkit-scrollbar{display:none;}
+  .carousel-slide{
+    flex:0 0 auto; scroll-snap-align:center;
+    width:150px; text-align:center;
+  }
+  .carousel-slide img{
+    width:100%; height:190px; object-fit:cover; object-position:top;
+    border-radius:14px;
+    box-shadow:0 10px 24px rgba(15,42,34,0.14);
+    margin-bottom:8px; display:block;
+  }
+  .carousel-slide span{font-weight:800; font-size:0.78rem; color:var(--teal-700);}
+
   /* FEATURES */
   .features{padding:60px 0 80px;}
   .features-head{text-align:center; max-width:560px; margin:0 auto 48px;}
@@ -258,7 +278,8 @@
 
   @media(max-width:860px){
     .hero .wrap{grid-template-columns:1fr;}
-    .hero-visual{height:280px; order:-1;}
+    .hero-visual{display:none;}
+    .hero-carousel{display:block; margin-top:8px;}
     h1.headline{font-size:2.4rem;}
     .feature-grid{grid-template-columns:1fr;}
     .use-case-grid{grid-template-columns:1fr;}
@@ -312,6 +333,27 @@
         The Fam
       </div>
       <div class="float-card f2">🎉 Plan Sent to The Fam</div>
+    </div>
+
+    <div class="hero-carousel">
+      <div class="carousel-track">
+        <div class="carousel-slide">
+          <img src="assets/screenshots/groups.jpg" alt="HerdUs Groups screen">
+          <span>Your groups</span>
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/screenshots/calendar.jpg" alt="HerdUs shared calendar view">
+          <span>Shared availability</span>
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/screenshots/dayview.jpg" alt="HerdUs day drill-down view">
+          <span>Everyone's free time</span>
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/screenshots/newplan.jpg" alt="HerdUs new plan screen">
+          <span>Send the plan</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>

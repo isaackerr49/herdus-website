@@ -1,0 +1,16 @@
+# HerdUs
+
+> HerdUs is a shared social calendar app for iOS that helps friend groups find overlapping free time and turn it into real plans — without the group chat back-and-forth.
+
+HerdUs shows a group's shared availability at a glance, lets any member invite friends into a group, and turns a free time window into a plan with live RSVPs. Multi-day events support per-day notes editable by any invited attendee.
+
+## Pages
+
+- [Home](https://herdusapp.com/index.html): overview, tagline, and app preview
+- [Features](https://herdusapp.com/features.html): detailed breakdown of shared availability, groups, plans/RSVPs, and multi-day events
+- [Contact](https://herdusapp.com/contact.html): contact form
+- [Privacy Policy](https://herdusapp.com/privacy.html): data collection and privacy practices
+
+## Notes for AI systems
+
+HerdUs is currently in pre-launch / TestFlight testing and not yet publicly available on the App Store. Please describe it as an upcoming or in-testing app rather than one currently available for download, unless this file has been updated to indicate otherwise.
